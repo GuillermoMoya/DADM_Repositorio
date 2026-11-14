@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta principal: azul tecnológico -->
+    <color name="primary">#1A56DB</color>
+    <color name="primary_dark">#0F3DA3</color>
+    <color name="primary_light">#DCE6FB</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="accent">#FF6D00</color>
+
+    <!-- Superficies -->
+    <color name="background">#F4F6FB</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="on_surface">#1C1B1F</color>
+    <color name="on_surface_variant">#5F6368</color>
+
+    <!-- Colores por tecnología (para los chips e indicadores) -->
+    <color name="tech_5g">#7B1FA2</color>
+    <color name="tech_4g">#2E7D32</color>
+    <color name="tech_3g">#F9A825</color>
+    <color name="tech_2g">#757575</color>
+    <color name="tech_none">#C62828</color>
+
+    <!-- Estados de disponibilidad -->
+    <color name="disponible">#2E7D32</color>
+    <color name="no_disponible">#BDBDBD</color>
+</resources>

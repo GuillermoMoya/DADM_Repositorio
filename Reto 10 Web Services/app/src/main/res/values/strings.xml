@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Cobertura Móvil CO</string>
+
+    <string name="subtitulo">Cobertura móvil 4G/5G en Colombia</string>
+    <string name="fuente">Datos abiertos · datos.gov.co</string>
+
+    <string name="hint_busqueda">Escribe un municipio (ej. Medellín)</string>
+    <string name="accion_buscar">Buscar</string>
+
+    <string name="estadisticas_titulo">Resumen de cobertura</string>
+    <string name="estadisticas_vacio">Busca un municipio para ver sus estadísticas de cobertura.</string>
+    <string name="total_registros">%1$d registros encontrados</string>
+
+    <string name="estado_inicial">Consulta la cobertura móvil de cualquier municipio del país.</string>
+    <string name="sin_resultados">No se encontraron registros para ese municipio.</string>
+    <string name="error_red">No se pudo consultar el servicio. Revisa tu conexión e inténtalo de nuevo.</string>
+    <string name="campo_vacio">Escribe el nombre de un municipio para buscar.</string>
+
+    <string name="etiqueta_2g">2G</string>
+    <string name="etiqueta_3g">3G</string>
+    <string name="etiqueta_4g">4G</string>
+    <string name="etiqueta_5g">5G</string>
+</resources>
