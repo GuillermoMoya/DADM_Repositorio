@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="start|top"
+    android:paddingStart="12dp"
+    android:paddingEnd="56dp"
+    android:paddingVertical="6dp">
+
+    <ImageView
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/bg_avatar_asistente"
+        android:padding="5dp"
+        android:src="@drawable/ic_chef"
+        android:contentDescription="@string/app_name" />
+
+    <TextView
+        android:id="@+id/texto_mensaje"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_burbuja_asistente"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="10dp"
+        android:textColor="@color/texto_asistente"
+        android:textSize="15sp"
+        android:lineSpacingExtra="2dp"
+        tools:text="¡Perfecto para un desayuno rápido! Te propongo unos huevos revueltos con tomate." />
+
+</LinearLayout>

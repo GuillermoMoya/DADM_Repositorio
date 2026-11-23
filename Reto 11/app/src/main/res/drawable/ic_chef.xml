@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Gorro de chef -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M12,3C9.79,3 7.9,4.34 7.2,6.26C5.36,6.63 4,8.25 4,10.2C4,12.1 5.28,13.69 7,14.17V19C7,19.55 7.45,20 8,20H16C16.55,20 17,19.55 17,19V14.17C18.72,13.69 20,12.1 20,10.2C20,8.25 18.64,6.63 16.8,6.26C16.1,4.34 14.21,3 12,3Z" />
+    <!-- Banda del gorro -->
+    <path
+        android:fillColor="@color/accent"
+        android:pathData="M8,17.5H16V19C16,19.28 15.78,19.5 15.5,19.5H8.5C8.22,19.5 8,19.28 8,19V17.5Z" />
+</vector>

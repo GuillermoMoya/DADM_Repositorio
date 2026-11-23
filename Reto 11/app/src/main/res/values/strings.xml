@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Chef IA</string>
+    <string name="app_subtitulo">Tu asistente de cocina</string>
+
+    <string name="hint_mensaje">Escribe qué quieres cocinar…</string>
+    <string name="enviar">Enviar</string>
+    <string name="escribiendo">Chef IA está escribiendo…</string>
+
+    <!-- Mensaje de bienvenida (lobby) al abrir la app -->
+    <string name="bienvenida">¡Hola! 👋 Soy el **Chef IA**, y estás en mi cocina. 🍳\n\nAquí te echo una mano con lo que quieras preparar. Esto es lo que puedo hacer por ti:\n\n- 🥘 **Recetas** a partir de los ingredientes que tengas.\n- 🔄 **Sustituciones** cuando te falte algo.\n- ⏱️ **Tiempos y técnicas** de cocción.\n- 🧊 **Conservación y porciones.**\n\n**¿Cómo empezamos?** Cuéntame qué tienes en la nevera o qué se te antoja, o toca una de las sugerencias de abajo. ¡Manos a la masa! 👇</string>
+
+    <string name="titulo_sugerencias">Prueba con…</string>
+    <string name="sugerencia_1">Tengo huevos, tomate y pan 🍳</string>
+    <string name="sugerencia_2">Receta rápida para la cena 🍝</string>
+    <string name="sugerencia_3">¿Con qué reemplazo la mantequilla? 🧈</string>
+
+    <string name="error_sin_internet">Sin conexión a internet. Revisa tu red e inténtalo de nuevo.</string>
+</resources>
