@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta culinaria: tomate, terracota y crema -->
+    <color name="primary">#E8502D</color>        <!-- Rojo tomate -->
+    <color name="primary_dark">#B23A1C</color>    <!-- Terracota oscuro -->
+    <color name="primary_light">#FBE3DB</color>   <!-- Crema rosada -->
+    <color name="on_primary">#FFFFFF</color>
+    <color name="accent">#F2A900</color>          <!-- Amarillo azafrán -->
+    <color name="accent_green">#4C9A2A</color>    <!-- Verde albahaca -->
+
+    <!-- Superficies cálidas tipo mantel de cocina -->
+    <color name="background">#FFF7EE</color>      <!-- Crema de fondo -->
+    <color name="surface">#FFFFFFFF</color>
+    <color name="on_surface">#3A2A22</color>      <!-- Marrón café -->
+    <color name="on_surface_variant">#8A7566</color>
+
+    <!-- Burbujas de chat -->
+    <color name="burbuja_usuario">#E8502D</color>     <!-- Usuario: tomate -->
+    <color name="texto_usuario">#FFFFFF</color>
+    <color name="burbuja_asistente">#FFFFFF</color>   <!-- Asistente: blanco -->
+    <color name="texto_asistente">#3A2A22</color>
+    <color name="borde_asistente">#F0DCCB</color>
+
+    <!-- Barra de entrada -->
+    <color name="campo_fondo">#FFFFFF</color>
+    <color name="campo_borde">#E7D3C4</color>
+</resources>

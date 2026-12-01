@@ -1,0 +1,77 @@
+{
+  "project_info": {
+    "project_number": "868120867621",
+    "firebase_url": "https://triqui-online-c3233-default-rtdb.firebaseio.com",
+    "project_id": "triqui-online-c3233",
+    "storage_bucket": "triqui-online-c3233.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:868120867621:android:af1f62e254c73fc344e0cc",
+        "android_client_info": {
+          "package_name": "co.edu.unal.reto11_chef"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "868120867621-g4bc7f7njcqjfjl1sktq5df9hcbi8vfq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "co.edu.unal.reto11_chef",
+            "certificate_hash": "bc7a5573c6f7f29a8b12da91fb4c8167224656e6"
+          }
+        },
+        {
+          "client_id": "868120867621-9renrltjbht9hda7s5p2ml5611vv4sqv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCa0QzvRLhSNGMNrSSxU7zga8EEABys2_k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "868120867621-9renrltjbht9hda7s5p2ml5611vv4sqv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:868120867621:android:f33c7e9e0fb0763d44e0cc",
+        "android_client_info": {
+          "package_name": "co.edu.unal.reto4_tictactoe"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "868120867621-9renrltjbht9hda7s5p2ml5611vv4sqv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCa0QzvRLhSNGMNrSSxU7zga8EEABys2_k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "868120867621-9renrltjbht9hda7s5p2ml5611vv4sqv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

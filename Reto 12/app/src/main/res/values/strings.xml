@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Chef IA</string>
+    <string name="app_subtitulo">Tu asistente de cocina</string>
+
+    <string name="hint_mensaje">Escribe qué quieres cocinar…</string>
+    <string name="enviar">Enviar</string>
+    <string name="escribiendo">Chef IA está escribiendo…</string>
+
+    <!-- Mensaje de bienvenida (lobby) al abrir la app -->
+    <string name="bienvenida">¡Hola! 👋 Soy el **Chef IA**, y estás en mi cocina. 🍳\n\nAquí te echo una mano con lo que quieras preparar. Esto es lo que puedo hacer por ti:\n\n- 🥘 **Recetas** a partir de los ingredientes que tengas.\n- 🔄 **Sustituciones** cuando te falte algo.\n- ⏱️ **Tiempos y técnicas** de cocción.\n- 🧊 **Conservación y porciones.**\n\n**¿Cómo empezamos?** Cuéntame qué tienes en la nevera o qué se te antoja, o toca una de las sugerencias de abajo. ¡Manos a la masa! 👇</string>
+
+    <string name="titulo_sugerencias">Prueba con…</string>
+    <string name="sugerencia_1">Tengo huevos, tomate y pan 🍳</string>
+    <string name="sugerencia_2">Receta rápida para la cena 🍝</string>
+    <string name="sugerencia_3">¿Con qué reemplazo la mantequilla? 🧈</string>
+
+    <string name="error_sin_internet">Sin conexión a internet. Revisa tu red e inténtalo de nuevo.</string>
+
+    <!-- Pantalla de inicio de sesión (Reto 12) -->
+    <string name="login_titulo">Bienvenido a Chef IA</string>
+    <string name="login_subtitulo">Inicia sesión para entrar a la cocina 🍳</string>
+    <string name="login_boton_google">Continuar con Google</string>
+    <string name="login_nota">Usamos tu cuenta de Google para identificarte. No guardamos tu contraseña.</string>
+    <string name="login_exito">¡Autenticación exitosa! Bienvenido, %1$s 👨\u200d🍳</string>
+    <string name="login_fallo">Autenticación fallida: %1$s</string>
+    <string name="login_cargando">Conectando con Google…</string>
+
+    <!-- Chat / sesión -->
+    <string name="cerrar_sesion">Cerrar sesión</string>
+    <string name="sesion_cerrada">Sesión cerrada. ¡Hasta pronto!</string>
+    <string name="saludo_chat">¡Hola, %1$s! 👋 Ya estás en la cocina.</string>
+</resources>
